@@ -19,7 +19,6 @@ I build websites for schools, colleges, salons, weddings and small businesses.
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 
 ## Projects
-- 🌻 [Sunflower Tasty](https://github.com/sajith-webdev/sunflower-tasty): installable web app ([Live Demo](https://sajith-webdev.github.io/sunflower-tasty/))
 - 🏥 [Hospital Management System](https://github.com/sajith-webdev/hospital-management-system): Java project
 
 ## Connect with Me
