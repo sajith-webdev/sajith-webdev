@@ -8,6 +8,7 @@
 
 ## About Me
 I build websites for schools, colleges, salons, weddings and small businesses.
+
 🟢 Open to work
 
 ## Skills
