@@ -1,7 +1,9 @@
 # Hi, I'm Mohamed Sajith 👋
 
 🎓 IT Undergraduate at SLTC Research University
+
 💻 Web Developer
+
 📍 Puttalam, Sri Lanka
 
 ## About Me
